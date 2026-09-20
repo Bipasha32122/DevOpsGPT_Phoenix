@@ -2,6 +2,10 @@
 
 A new Flutter project.
 
+## Project Overview
+
+DevOpsGPT Phoenix is an AI-based AWS DevOps monitoring project.
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
